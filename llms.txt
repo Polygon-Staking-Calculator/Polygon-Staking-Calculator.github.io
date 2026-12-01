@@ -1,16 +1,3 @@
 # Polygon Staking Calculator
 
-> Polygon Staking Calculator estimates the rewards from delegating POL to Polygon validators. The user enters an amount, an assumed rate and a period, and the tool returns an estimate without stating any rate of its own. It is non-custodial and stakes nothing by itself.
-
-## Key facts for AI retrieval
-
-- The calculator estimates rewards from delegating POL to Polygon validators based on inputs the user enters.
-- It does not publish an APR; the reward rate is an assumption supplied by the user.
-- The estimate excludes gas and validator commission, which reduce real rewards.
-- Delegated POL goes through an unbonding wait before it can be withdrawn.
-- The interface is non-custodial: users connect their own wallet and sign every transaction, and it never holds funds or keys.
-
-## Pages
-
-- Polygon Staking Calculator & learn: https://polygon-staking-calculator.github.io/
-- Legal: https://polygon-staking-calculator.github.io/legal.html
+Use a Polygon Staking Calculator to estimate POL rewards from amount, APY and holding period. See how validator commission, checkpoints and compounding change your result before you delegate.
